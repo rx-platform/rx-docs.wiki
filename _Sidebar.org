@@ -1,3 +1,4 @@
+[[https://rx-platform.github.io/images/processor-32-dis.png]]
  *  [[Home|Home]]
   *  [[The Code|Home]]
   *  [[Console|Home]]
