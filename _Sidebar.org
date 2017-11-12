@@ -1,6 +1,6 @@
 [[https://rx-platform.github.io/images/processor-32-dis.png]]
  *  [[Home|Home]]
-  *  [[The Code|[The-Code]]
+  *  [[The Code|[The Code]]
   *  [[Console|Home]]
   *  [[C/C++|Home]]
   *  [[Python|Home]]
