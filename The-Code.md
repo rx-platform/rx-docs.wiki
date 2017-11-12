@@ -1,4 +1,4 @@
-# What this wiki is about
+### Build and Understand the Code
 
 The main intention with this section is to help a programmer to build and understand the platform code contained in this repository.
 
