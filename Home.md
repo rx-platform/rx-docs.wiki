@@ -1,10 +1,15 @@
 
 # RX Platform
 
-[[https://rx-platform.github.io/images/processor-64-dis.png]]
 
 
-RX Platform is distributed platform for building applications that exchange Real-Time data. The main intention for building this platform is to connect different kind of programmers (Industrial Languages, C, C++, C#, Java, Python) on the same project and to enable them to collaborate and share ideas and solutions. So, there are basically three groups of users that will benefit from using this platform.
+RX Platform is distributed platform for building applications that exchange Real-Time data.
+
+### Build and Understand the Code 
+[[https://rx-platform.github.io/images/tools2.png]]
+
+
+The main intention for building this platform is to connect different kind of programmers (Industrial Languages, C, C++, C#, Java, Python) on the same project and to enable them to collaborate and share ideas and solutions. So, there are basically three groups of users that will benefit from using this platform.
 
 ### Automation and Process Engineers
 [[https://github.com/rx-platform/rx-platform.github.io/blob/master/images/eng_img.png]]
