@@ -1,6 +1,6 @@
 ### Build and Understand the Code
 
-The main intention with this section is to help a programmer to build and understand the platform code contained in this repository.
+The main intention with this section is to help a programmer to build and understand the platform code contained in rx-platform.
 
 So, to start with the main function. This function is actually left out from the repository. It depends on your environment so no projects are uploaded. If you set your working environment correctly you just write the missing main function.
 
