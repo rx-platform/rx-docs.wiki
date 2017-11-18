@@ -45,4 +45,4 @@ On Windows machines this is the main function example:
  	return host.console_main(argc, argv);
  }
 ```
-
+- [Smart Pointers in RX Platform](Smart-Pointers)
