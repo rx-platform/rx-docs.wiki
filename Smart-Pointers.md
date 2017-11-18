@@ -10,7 +10,7 @@ using namespace rx::pointers
 
 
 RX Platform has custom implementation of smart pointers in a current version (0.5.0). This implementation has the following properties:
-- Pointers are based on self contained reference counting.  
+- Pointers are based on self contained reference counting. The basic principle can be seen on assignment operator of the smart pointer class:
 ```cpp
 template <class ptrT>
 class reference : public basic_smart_ptr<ptrT>  
@@ -18,7 +18,7 @@ class reference : public basic_smart_ptr<ptrT>
 
 ...
 
-        // assigment operator
+        // assignment operator
 	reference<ptrT>& operator=(const reference<ptrT>& right)
 	{
 		if (this != &right)
