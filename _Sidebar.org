@@ -1,11 +1,11 @@
 [[https://rx-platform.github.io/images/processor-32-dis.png]]
  *  [[Home|Home]]
-  *  [[The Code|The-Code]]
-   *  [[Smart Pointers|Smart-Pointers]]
   *  [[Console|Home]]
   *  [[C/C++|Home]]
   *  [[Python|Home]]
   *  [[C#|Home]]
   *  [[Java|Home]]
   *  [[IEC-61131|Home]]
+  *  [[The Code|The-Code]]
+   *  [[Smart Pointers|Smart-Pointers]]
 
