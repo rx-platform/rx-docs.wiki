@@ -53,8 +53,8 @@ void accept_reference(reference<reference_object> ref)
 }
 
 // this function is knows definition of class A
-void some_function1()
+void some_function()
 {
-	send_object(create_reference<A>());
+	send_object(rx_create_reference<A>());
 }
 ```
