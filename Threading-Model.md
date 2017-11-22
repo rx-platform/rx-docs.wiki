@@ -2,7 +2,8 @@
 ```cpp
 #include "lib/rx_job.h"
 // includes "lib/rx_thread.h"
-using namespace rx::pointers 
+using namespace rx::threads;
+using namespace rx::jobs;
 ```
 RX Platform in current version (**Atom Ver 0.5.1**) uses the following threading regarded base classes:
 ```cpp
