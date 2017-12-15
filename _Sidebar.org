@@ -1,7 +1,7 @@
 [[https://rx-platform.github.io/images/processor-32-dis.png]]
   *  [[Home|Home]]
   *  [[RX Platform|RX-Platform]]
-  *  [[Console|The-Console]]
+   *  [[Console|The-Console]]
   *  [[C/C++|Home]]
   *  [[Python|Home]]
   *  [[C#|Home]]
