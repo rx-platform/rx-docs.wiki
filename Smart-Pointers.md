@@ -3,7 +3,7 @@
 #include "lib/rx_ptr.h"
 using namespace rx::pointers 
 ```
-RX Platform has custom implementation of smart pointers in a current version (**Atom Ver 0.5.0**). This implementation has the following properties:
+RX Platform has custom implementation of smart pointers in a current version (**Atom Ver 0.5.13**). This implementation has the following properties:
 - Pointers are based on self contained reference counting. The basic principle can be seen on assignment operator of the smart pointer class:
 ```cpp
 template <class ptrT>
