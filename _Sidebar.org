@@ -1,5 +1,6 @@
 [[https://rx-platform.github.io/images/processor-32-dis.png]]
- *  [[Home|Home]]
+  *  [[Home|Home]]
+  *  [[RX Platform|RX-Platform]]
   *  [[Console|The-Console]]
   *  [[C/C++|Home]]
   *  [[Python|Home]]
@@ -7,7 +8,6 @@
   *  [[Java|Home]]
   *  [[IEC-61131|Home]]
   *  [[The Code|The-Code]]
-   *  [[Why?|Why-another-framework]]
    *  [[Smart Pointers|Smart-Pointers]]
    *  [[Threading Model|Threading-Model]]
 
