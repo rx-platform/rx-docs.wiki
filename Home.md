@@ -13,3 +13,9 @@ Well I'l try to explain...
 4. Industrial Networking is being more and more cooperative so with a support of couple of Standardized Protocols one can easily connect to virtually any Industrial Control System. This minimizes expenses of creating and certificating (it might be needed in Industrial Environment) Protocol Software.
 
 5. Industrial Languages are also Standardized and there is no need for customization regarding Industrial Type Languages.
+
+________
+
+  -  [[Find out more about the platform itself|RX-Platform]]
+
+  -  [[Learn about the code|The-Code]]
