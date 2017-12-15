@@ -4,7 +4,7 @@ ________
 Well I'l try to explain...
 
 
-1. All current Open Source Projects that are widely accepted are oriented to Cloud/Enterprise Solutions ([NodeJS](https://nodejs.org), [NGiNX](https://nginx.org) ...)
+1. All current Open Source Projects that are widely accepted are oriented to Cloud/Enterprise Solutions ([NodeJS](https://nodejs.org), [MongoDB](https://www.mongodb.org), [NGiNX](https://nginx.org) ...)
 
 2. Proprietary Software Solutions for Real-Time Platform already exists from Global Market Players (large engineering and industrial companies), and I think it's time to write a piece of software to cope with that.
 
