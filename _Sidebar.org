@@ -7,7 +7,7 @@
   *  [[Java|Home]]
   *  [[IEC-61131|Home]]
   *  [[The Code|The-Code]]
-   *  [[Why another framework?|Why-another-framework?]]
+   *  [[Why?|Why-another-framework?]]
    *  [[Smart Pointers|Smart-Pointers]]
    *  [[Threading Model|Threading-Model]]
 
