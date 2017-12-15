@@ -5,7 +5,7 @@
 using namespace rx::threads;
 using namespace rx::jobs;
 ```
-RX Platform in current version (**Atom Ver 0.5.1**) uses the following threading regarded base classes:
+RX Platform in current version (**Atom Ver 0.5.13**) uses the following threading regarded base classes:
 ```cpp
 class thread : public locks::waitable  
 {
