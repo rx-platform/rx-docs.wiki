@@ -42,4 +42,4 @@ Actually, TCP/IP telnet access to RX Platform is supported only as a replacement
 console@127.0.0.1:/world>█
 ```
 
-The starting point of any console that is new is basic **_help_** command. You can try it and get list of all commands with basic explanation (actually not yet quite sure in **Atom Ver 0.5.11** witch is current version).
+The starting point of any console that is new is basic **_help_** command. You can try it and get list of all commands with basic explanation (actually not yet quite sure in **Atom Ver 0.5.13** witch is current version).
