@@ -43,3 +43,25 @@ console@127.0.0.1:/world>█
 ```
 
 The starting point of any console that is new is basic **_help_** command. You can try it and get list of all commands with basic explanation (actually not yet quite sure in **Atom Ver 0.5.13** witch is current version).
+
+
+### Commands...
+
+
+There are several groups of commands and most important stuff are exploring commands **ls**, **dir**, **cd**. Using these commands, one can easily explore directories, objects, classes and namespaces. 
+
+
+
+Current position inside the platform can be easily seen in the command prompt line. Command prompt contains three import information: current security context user name, position in a directories/namespaces structure and position inside an object structure (seen as a yellow part of path). 
+
+* ### dir and ls commands
+
+These commands have same functionality as in all major operating systems. The command line switches are different:
+* **-q** includes quality information
+* **-t** includes timestamps
+* **-a** includes attributes
+* **-c** includes created time
+* **-f** includes all above fields and list everything
+
+Also, behavior of ls and dir command is different if executed without the switches. dir command list items as a table that contains name and type column. ls command displays items as a list of names. 
+
