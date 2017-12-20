@@ -2,6 +2,7 @@
   *  [[Home|Home]]
   *  [[RX Platform|RX-Platform]]
    *  [[Console|The-Console]]
+    *  [[dir, ls|The-Console#dir-and-ls-commands]]
   *  [[C/C++|Home]]
   *  [[Python|Home]]
   *  [[C#|Home]]
