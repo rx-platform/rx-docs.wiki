@@ -54,7 +54,7 @@ There are several groups of commands and most important stuff are exploring comm
 
 Current position inside the Platform can be easily seen in the command prompt line. Command prompt contains three import information: current security context user name, position in a directories/namespaces structure and position inside an object structure (seen as a yellow part of path). 
 
-* ### dir and ls commands
+* ### dir, ls
 
 These commands list content of the current console position. They have the same functionality as in all major operating systems. The command line switches are different:
 * **-q** includes quality information
@@ -65,7 +65,7 @@ These commands list content of the current console position. They have the same 
 
 Also, behavior of ls and dir command is different if executed without the switches. dir command list items as a table that contains name and type column. ls command displays items as a list of names. 
 
-* ### cd command 
+* ### cd 
 
 This command changes current position of a console interface inside the Platform. Root position of the platform is root `/` directory. Position can be changed either as a absolute path `>cd /_sys/bin` or as a relative path from current position `>cd ../objects`.
 
@@ -74,19 +74,19 @@ This command changes current position of a console interface inside the Platform
 
 Commands from this group enable user to get information about Platform, running environment and items inside the Platform.
 
-* ### pname command 
+* ### pname
 
 This command dumps information about Platform and Hardware Environment
 
-* ### term command 
+* ### term
 
 This command dumps information about terminal stack of the current console
 
-* ### host command 
+* ### host 
 
 This command dumps information about hosts stack of the Platform
 
-* ### info and code command 
+* ### info,code
 
 These commands dumps general information and code information about specific item in the Platform. Item can be specified using either absolute or using relative path from the current console position `>info /_sys/objects/io_pool` `>code /_sys/objects/io_pool`.
 
