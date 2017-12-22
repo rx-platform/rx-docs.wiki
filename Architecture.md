@@ -1,4 +1,5 @@
-Overall architecture of entire system is shown on picture below: 
+# RX Platform Global Architecture
 
-![Architecture](https://github.com/rx-platform/rx-docs/blob/master/Architecture.png)
-cvvvvv
+Overall architecture of entire system is shown on picture below:
+
+![Alt](https://github.com/rx-platform/rx-docs/blob/master/Overall.png)
