@@ -1,4 +1,4 @@
-# RX Platform Global Architecture
+### RX Platform Global Architecture
 
 Overall architecture of entire system is shown on picture below:
 
