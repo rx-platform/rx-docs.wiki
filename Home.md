@@ -18,6 +18,7 @@ timerPeriod >------------|PT   ET|---
 	                 +-------+
 
 (*reset start bit for future use*)
+
 startTimer                              startTimer				
 ---| |-------------------------------------(R)---
 ```
