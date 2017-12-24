@@ -31,7 +31,7 @@ Usage of this timer class in C# is shown bellow:
      public MyTimer(TimerExpiredDelegate callback, RX::RXNodeId id=RX::RXNodeId::newID())
          : base(id)
      {
-         m_callback = callback;
+        m_callback = new TimerExpiredDelegate(callback);
      }
      public void Start(UInt32 period)
      {
