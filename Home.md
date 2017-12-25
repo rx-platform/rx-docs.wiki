@@ -11,15 +11,17 @@ We need a framework that enables Upper Layer software easily to interface with t
 
 In example bellow you can see dynamic behavior of timer class defined in a Ladder Diagram(LD) programing language.
 ```console  
-| (*start timer*)         +-------+                 |
-| startTimer              |  TON  |       timerDone |
-+---| |-------------------|IN    Q|----------( )----+
-|    timerPeriod >--------|PT   ET|---              | 
-|	                  +-------+                 |
-|  (*reset start bit for future use*)               |
-| startTimer                             startTimer |				
-+---| |-------------------------------------(R)-----+
-|                                                   |
+| (*start timer*)              MY_TMR                  |
+|                            +-------+                 |
+| startTimer                 |  TON  |       timerDone |
++----| |--+------------------|IN    Q|----------( )----+
+|         |   timerPeriod>---|PT   ET|---              | 
+|	  |                  +-------+                 |
+|	  |                                            |
+|         |                        (*reset start bit*) |
+|         |                               startTimer   |				
+|         +------------------------------------(R)-----+
+|                                                      |
 ```
 Usage of this timer class in C# is shown bellow:
 ```cs
