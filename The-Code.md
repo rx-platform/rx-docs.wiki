@@ -45,6 +45,7 @@ On Windows machines this is the main function example:
  	return host.console_main(argc, argv);
  }
 ```
-- [Why another framework?](Home)
+- [Why another framework? - Home Page of the Project](Home)
 - [Smart Pointers in RX Platform](Smart-Pointers)
+- [Error Codes](Error-Codes)
 - [Threading Model](Threading-Model)
