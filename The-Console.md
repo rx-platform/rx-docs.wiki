@@ -4,6 +4,15 @@
 The RX Console is one of the platform interfaces you can easily use to access every part of the RX Platform itself. 
 
 
+To skip the introduction you can see commands directly
+ - 
+ - [`ld`,`dir`](dir-rs)
+ - [`cd`](cd)
+ - [`info`,`code`](info-code)
+ - [`pname`](pname)
+ - [`host`](host)
+ - [`term`](term)
+
 Console is built at lowest engine level so with-it system can be easily configured, tested and administered. There are several ways to access the RX Console. Easiest way to access it is by running an Interactive Console Host.  On Windows Systems just double-click icon _**rx_interactive.exe**_ or start it from console, and on Linux Systems just start _**rx_interactive**_ program. It enables an engine to be tested in an easy way. You can execute program in any terminal emulator and you have interactive server up and running.
 
 ```terminal
