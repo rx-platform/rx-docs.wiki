@@ -5,12 +5,12 @@ The RX Console is one of the platform interfaces you can easily use to access ev
 ____________________________
 To skip the introduction you can see commands directly:
 
- - [`ld`,`dir`](dir-rs), [`cd`](cd)
- - [`pname`](pname), [`term`](term),[`host`](host)
- - [`time`](time), [`sleep`](sleep)
- - [`info`,`code`](info-code)
- - [`enter`,`leave`](enter-leave)
- - [`sec`](sec),[`log`](log)
+ - [`dir`,`ls`](#dir-ls), [`cd`](#cd)
+ - [`pname`](#pname), [`term`](#term),[`host`](#host)
+ - [`time`](#time), [`sleep`](#sleep)
+ - [`info`,`code`](#info-code)
+ - [`enter`,`leave`](#enter-leave)
+ - [`sec`](#sec),[`log`](#log)
 __________________
 
 Console is built at lowest engine level so with-it system can be easily configured, tested and administered. There are several ways to access the RX Console. Easiest way to access it is by running an Interactive Console Host.  On Windows Systems just double-click icon _**rx_interactive.exe**_ or start it from console, and on Linux Systems just start _**rx_interactive**_ program. It enables an engine to be tested in an easy way. You can execute program in any terminal emulator and you have interactive server up and running.
@@ -105,11 +105,11 @@ This command dumps information about terminal stack of the current console
 
 This command dumps information about hosts stack of the Platform
 
-  *   ### info,code
+  *   ### info, code
 
 These commands dumps general information and code information about specific item in the Platform. Item can be specified using either absolute or using relative path from the current console position `>info /_sys/objects/io_pool` `>code /_sys/objects/io_pool`.
 
-  *   ### enter,leave
+  *   ### enter, leave
 
 The `enter` command changes current position of a console interface inside some Object in Current Directory.The objct name cam be specified as absolute and relative path (for example ` >enter /_sys/objects/io_pool `  And `leave` command leaves currently active object.
 
