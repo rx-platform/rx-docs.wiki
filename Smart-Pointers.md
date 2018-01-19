@@ -50,6 +50,10 @@ class A : public reference_object
 void accept_reference(reference<reference_object> ref)
 {
 	reference<A> received = ref.cast_to<reference<A> >();
+	if (received)
+	{
+	    ...
+	}
 }
 
 // this function is knows definition of class A
