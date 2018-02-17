@@ -6,7 +6,7 @@ ________
 We need a framework that enables Upper Layer software easily to interface with time accuracy needed for control systems. 
 
  - RX Platform enables programmers to deploy C or industrial (FBD, Ladder...) program as a definition for upper layers classes dynamic behavior.
- - Also Platform is constructed and allowed to be extended by applications written in C, C++, or industrial programing languages (FBD, Ladder Lidagram)…
+ - Also, Platform is constructed and allowed to be extended by applications written in C, C++, or industrial programing languages (FBD, Ladder Diagram)…
 
 
 In example bellow you can see dynamic behavior of timer class defined in a Ladder Diagram(LD) programing language.
