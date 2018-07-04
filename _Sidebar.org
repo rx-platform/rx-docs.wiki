@@ -1,4 +1,4 @@
-[[https://rx-platform.github.io/images/processor-32-dis.png]]
+[[https://rx-platform.github.io/images/favicon-32.png]]
   *  [[Home|Home]]
   *  [[RX Platform|RX-Platform]]
    *  [[Architecture|Architecture]]
