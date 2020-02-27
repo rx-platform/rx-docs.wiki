@@ -16,8 +16,8 @@ In example bellow you can see dynamic behavior of timer class defined in a Ladde
 | startTimer                 |  TON  |       timerDone |
 +----| |--+------------------|IN    Q|----------( )----+
 |         |   timerPeriod>---|PT   ET|---              | 
-|	  |                  +-------+                 |
-|	  |                                            |
+|         |                  +-------+                 |
+|         |                                            |
 |         |                                 startTimer |				
 |         +-------------------------------------(R)----+
 |                                                      |
